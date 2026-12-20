@@ -4,7 +4,7 @@ Define these before including pp_foreach to leave out [built-in iterators](Built
 
 | Define | Leaves out |
 |---|---|
-| `PP_FOREACH_NO_PLAYERS` | `Player`, `Bot`, `NPC` and `Character` |
+| `PP_FOREACH_NO_PLAYERS` | `Player`, `Bot`, `NPC`, `Character` and `PlayerInVehicle` |
 | `PP_FOREACH_NO_VEHICLES` | `Vehicle` |
 | `PP_FOREACH_NO_ACTORS` | `Actor` |
 

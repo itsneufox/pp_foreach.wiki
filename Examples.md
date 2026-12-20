@@ -20,14 +20,7 @@ stock RemoveEmptyVehicles()
     foreach (new vehicleid : Vehicle)
     {
         new bool:used;
-        foreach (new i : Player)
-        {
-            if (IsPlayerInVehicle(i, vehicleid))
-            {
-                used = true;
-                break;
-            }
-        }
+        foreach (new i : PlayerInVehicle[vehicleid]) used = true;
         if (!used) DestroyVehicle(vehicleid);
     }
 }
